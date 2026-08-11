@@ -1,0 +1,154 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #fff8f0;
+  color: #2f2a24;
+  line-height: 1.7;
+}
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 32px 24px 48px;
+}
+header {
+  text-align: center;
+  margin-bottom: 28px;
+}
+header h1 {
+  margin: 0;
+  font-size: clamp(2.2rem, 4vw, 3.4rem);
+  color: #9b3d12;
+  letter-spacing: 0.02em;
+}
+header p {
+  margin: 14px auto 0;
+  max-width: 720px;
+  font-size: 1.05rem;
+  color: #5c4b3e;
+  font-style: italic;
+}
+nav.toc {
+  background: #fff5eb;
+  border: 1px solid #e7d3c4;
+  border-radius: 18px;
+  padding: 22px 24px;
+  margin-bottom: 36px;
+  box-shadow: 0 10px 24px rgba(118, 88, 72, 0.12);
+}
+nav.toc h2 {
+  margin: 0 0 14px;
+  font-size: 1.5rem;
+  color: #7b2f05;
+}
+nav.toc ul {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+}
+nav.toc li {
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+nav.toc a {
+  color: #ad4f1a;
+  text-decoration: none;
+}
+nav.toc a:hover {
+  text-decoration: underline;
+}
+.recipe {
+  margin-bottom: 48px;
+  padding: 28px;
+  background: #ffffff;
+  border-radius: 22px;
+  border: 1px solid #e8d7c9;
+  box-shadow: 0 16px 32px rgba(133, 95, 67, 0.1);
+}
+.recipe h2 {
+  margin-top: 0;
+  font-size: clamp(1.9rem, 3vw, 2.6rem);
+  color: #8b3513;
+  font-family: 'Georgia', serif;
+}
+.recipe .meta {
+  margin: 8px 0 24px;
+  color: #8b6b54;
+  font-size: 0.98rem;
+}
+.recipe img {
+  display: block;
+  width: 100%;
+  max-height: 360px;
+  object-fit: cover;
+  border-radius: 18px;
+  margin-bottom: 24px;
+}
+.section-title {
+  margin: 0 0 16px;
+  font-size: 1.25rem;
+  color: #6b3820;
+  letter-spacing: 0.01em;
+}
+.detail-list,
+.step-list {
+  margin: 0 0 24px;
+  padding-left: 20px;
+}
+.detail-list li {
+  margin-bottom: 10px;
+  color: #5c4838;
+}
+.ingredient-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 24px;
+}
+.ingredient-table th,
+.ingredient-table td {
+  border: 1px solid #e3d2c2;
+  padding: 12px 14px;
+  text-align: left;
+}
+.ingredient-table th {
+  background: #f5e6db;
+  font-weight: 700;
+  color: #6f3b22;
+}
+.ingredient-table tbody tr:nth-child(even) {
+  background: #fff7f0;
+}
+.recipe p {
+  margin: 0 0 18px;
+  color: #4f3e33;
+  font-size: 1rem;
+}
+.step-list li {
+  margin-bottom: 14px;
+}
+.recipe a.source {
+  color: #9b3d12;
+  text-decoration: none;
+  font-weight: 600;
+}
+.recipe a.source:hover {
+  text-decoration: underline;
+}
+.back-top {
+  display: inline-block;
+  margin-top: 8px;
+  color: #7b2f05;
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+.back-top:hover {
+  text-decoration: underline;
+}
+@media (max-width: 780px) {
+  .recipe {
+    padding: 20px;
+  }
+  .recipe img {
+    max-height: 260px;
+  }
+}
